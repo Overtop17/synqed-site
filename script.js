@@ -263,15 +263,16 @@ const PROJECTS =
 
   /* ---------- brand logos: reveal from blur once, when ~25% visible ---------- */
   (function () {
-    const els = [$(".logos"), $(".logos2")];
+    const m = Array.from(document.querySelectorAll(".mlogos img"));
+    const els = [$(".logos"), $(".logos2"), ...m];
     if (reduce || !("IntersectionObserver" in window)) return;
-    els.forEach((el, i) => { el.style.setProperty("--rd", i ? ".15s" : "0s"); el.classList.add("reveal-pre"); });
+    els.forEach((el, i) => { el.style.setProperty("--rd", (i < 2 ? i * 0.15 : (i - 2) * 0.2) + "s"); el.classList.add("reveal-pre"); });
     const io = new IntersectionObserver((ents) => {
       if (!ents.some((e) => e.isIntersecting)) return;
       els.forEach((el) => el.classList.add("reveal-in"));
       io.disconnect();
     }, { threshold: 0.25 });
-    io.observe(els[0]);
+    io.observe(window.matchMedia("(max-width:700px)").matches ? m[0] : els[0]);
   })();
 
   /* ---------- hide the top menu from the Credits anchor onward ---------- */
