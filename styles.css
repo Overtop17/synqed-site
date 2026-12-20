@@ -77,7 +77,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .form input:focus,.form textarea:focus{box-shadow:0 0 0 2px #fff8}
 .form input.bad{box-shadow:0 0 0 2px #e66}
 .f-name{top:969px;height:78px}.f-mail{top:1091px;height:78px}.f-msg{top:1213px;height:179px}
-.send{left:calc(50% - 74px);top:1449px;width:170px;height:46px;border:2px solid #fff;border-radius:30px;background:transparent;font-size:14px;transition:background .2s,color .2s}
+.send{left:calc(50% - 74px);top:1449px;width:170px;height:46px;border:2px solid #fff;border-radius:30px;background:#000;font-size:14px;transition:background .2s,color .2s}
 .send:hover{background:#fff;color:#000}
 .send:disabled{opacity:.5}
 .form-msg{left:calc(50% - 129px);top:1517px;width:280px;min-height:39px;font-size:13px;line-height:1.35;text-align:center}
