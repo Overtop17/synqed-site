@@ -368,7 +368,7 @@ const PROJECTS =
       msg.textContent = "Please enter a valid email address.";
       return;
     }
-    const data = { name: form.name.value.trim(), email: email.value.trim(), message: form.message.value.trim() };
+    const data = { name: form.name.value.trim(), email: email.value.trim(), message: form.message.value.trim(), budget: form.budget.value.trim() };
     if (FORM_ENDPOINT) {
       const btn = form.querySelector(".send");
       btn.disabled = true; msg.textContent = "";
@@ -385,7 +385,7 @@ const PROJECTS =
       }
       btn.disabled = false;
     } else {
-      const body = "Name: " + data.name + "\nEmail: " + data.email + "\n\n" + data.message;
+      const body = "Name: " + data.name + "\nEmail: " + data.email + "\nBudget: " + data.budget + "\n\n" + data.message;
       location.href = "mailto:" + CONTACT_EMAIL + "?subject=" + encodeURIComponent("SYNQED! website request") + "&body=" + encodeURIComponent(body);
       msg.textContent = THANKS;
     }

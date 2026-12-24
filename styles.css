@@ -43,12 +43,12 @@ button{font:inherit;color:inherit;cursor:pointer}
 .arrow-l{left:14px}.arrow-r{right:14px}
 
 /* lower part: 1779px tall design stage (y offsets = original page y - 1119) */
-.lower{position:relative;height:1779px;background:#000;overflow:hidden;zoom:var(--z,1)}
+.lower{position:relative;height:1901px;background:#000;overflow:hidden;zoom:var(--z,1)}
 .lower-bg img{position:absolute;left:50%;max-width:none;user-select:none;pointer-events:none}
 .bgA{top:0;width:1880px;height:909px;margin-left:-940px;object-fit:cover}
 .bgB{top:620px;width:1642px;height:1134px;margin-left:-821px;object-fit:cover}
 .bgS{top:-154px;width:1175px;height:1175px;margin-left:-605px}
-.bgG{top:1534px;width:1714px;height:245px;margin-left:-857px}
+.bgG{top:1656px;width:1714px;height:245px;margin-left:-857px}
 .stage{position:absolute;inset:0}
 .a{position:absolute;margin:0}
 .anchor{position:absolute;left:0;width:1px;height:1px;scroll-margin-top:0}
@@ -76,16 +76,17 @@ button{font:inherit;color:inherit;cursor:pointer}
 .form textarea{height:151px;padding:12px 14px;resize:none}
 .form input:focus,.form textarea:focus{box-shadow:0 0 0 2px #fff8}
 .form input.bad{box-shadow:0 0 0 2px #e66}
-.f-name{top:969px;height:78px}.f-mail{top:1091px;height:78px}.f-msg{top:1213px;height:179px}
-.send{left:calc(50% - 74px);top:1449px;width:170px;height:46px;border:2px solid #fff;border-radius:30px;background:#000;font-size:14px;transition:background .2s,color .2s}
+.f-name{top:969px;height:78px}.f-mail{top:1091px;height:78px}.f-msg{top:1213px;height:179px}.f-budget{top:1436px;height:78px}
+.form input::placeholder{color:#9a9a9a;opacity:1}
+.send{left:calc(50% - 74px);top:1571px;width:170px;height:46px;border:2px solid #fff;border-radius:30px;background:#000;font-size:14px;transition:background .2s,color .2s}
 .send:hover{background:#fff;color:#000}
 .send:disabled{opacity:.5}
-.form-msg{left:calc(50% - 129px);top:1517px;width:280px;min-height:39px;font-size:13px;line-height:1.35;text-align:center}
+.form-msg{left:calc(50% - 129px);top:1639px;width:280px;min-height:39px;font-size:13px;line-height:1.35;text-align:center}
 
-.foot-logo{left:calc(50% - 58.5px);top:1656px;width:146px;height:32px;overflow:hidden}
+.foot-logo{left:calc(50% - 58.5px);top:1778px;width:146px;height:32px;overflow:hidden}
 .foot-logo img{width:146px;height:82px;margin-top:-25px;max-width:none}
-.worldwide{left:calc(50% - 42.5px);top:1691px;width:115px;font-size:12px;line-height:17px;letter-spacing:.2em;text-align:center;white-space:nowrap}
-.copy{left:calc(50% - 6.5px);top:1714px;width:42px;font-size:9px;line-height:12px;letter-spacing:.2em;white-space:nowrap}
+.worldwide{left:calc(50% - 42.5px);top:1813px;width:115px;font-size:12px;line-height:17px;letter-spacing:.2em;text-align:center;white-space:nowrap}
+.copy{left:calc(50% - 6.5px);top:1836px;width:42px;font-size:9px;line-height:12px;letter-spacing:.2em;white-space:nowrap}
 
 /* lightbox */
 .lb[hidden]{display:none}
@@ -127,7 +128,7 @@ body.lb-open{overflow:hidden}
   .projects{height:calc(var(--u)*331)}
   .arrow{width:30px;height:48px}.arrow-l{left:6px}.arrow-r{right:6px}
 
-  .lower{height:calc(var(--u)*1420);zoom:1}
+  .lower{height:calc(var(--u)*1500);zoom:1}
   .lower::before{content:"";position:absolute;inset:0 0 auto 0;height:calc(var(--u)*99);background:linear-gradient(#000,#0000);z-index:1;pointer-events:none}
   .bgA,.bgB,.bgS,.bgG,.logos,.logos2{display:none}
   .mbg,.msh{display:block;object-fit:cover}
@@ -155,12 +156,13 @@ body.lb-open{overflow:hidden}
   .form .f-name{top:calc(var(--u)*848);height:calc(var(--u)*71)}
   .form .f-mail{top:calc(var(--u)*928);height:calc(var(--u)*71)}
   .form .f-msg{top:calc(var(--u)*1011);height:calc(var(--u)*110)}
-  .form .send{left:calc(var(--u)*100);top:calc(var(--u)*1151);width:calc(var(--u)*120);height:calc(var(--u)*42);font-size:calc(var(--u)*13)}
-  .form .form-msg{left:calc(var(--u)*30);top:calc(var(--u)*1205);width:calc(var(--u)*260);text-align:center}
-  .stage .foot-logo{left:calc(var(--u)*87);top:calc(var(--u)*1333);width:calc(var(--u)*146);height:calc(var(--u)*32)}
+  .form .f-budget{top:calc(var(--u)*1130);height:calc(var(--u)*71)}
+  .form .send{left:calc(var(--u)*100);top:calc(var(--u)*1231);width:calc(var(--u)*120);height:calc(var(--u)*42);font-size:calc(var(--u)*13)}
+  .form .form-msg{left:calc(var(--u)*30);top:calc(var(--u)*1285);width:calc(var(--u)*260);text-align:center}
+  .stage .foot-logo{left:calc(var(--u)*87);top:calc(var(--u)*1413);width:calc(var(--u)*146);height:calc(var(--u)*32)}
   .foot-logo img{width:100%;height:auto;margin-top:calc(var(--u)*-25)}
-  .stage .worldwide{left:calc(var(--u)*98);top:calc(var(--u)*1368);width:calc(var(--u)*125)}
-  .stage .copy{left:calc(var(--u)*110);top:calc(var(--u)*1390);width:calc(var(--u)*100);text-align:center}
+  .stage .worldwide{left:calc(var(--u)*98);top:calc(var(--u)*1448);width:calc(var(--u)*125)}
+  .stage .copy{left:calc(var(--u)*110);top:calc(var(--u)*1470);width:calc(var(--u)*100);text-align:center}
   .lb{padding:52px 14px 20px;align-items:flex-start}
   .lb-nav{top:auto;bottom:14px;transform:none;height:48px;width:32px}
   .lb-prev{left:14px}.lb-next{right:14px}
